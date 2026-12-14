@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91xyz服务器_企业级云服务器推荐_高防云主机与物理机租用</title>
+<meta name="description" content="91xyz服务器提供企业级云服务器、高防云主机与独立物理机租用，覆盖跨境业务、游戏后端与电商场景，稳定低延迟，7×24小时运维支持。">
+<meta name="keywords" content="91xyz服务器,云服务器,高防云主机,物理机租用,服务器推荐">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#1f4fd8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f4fd8'/%3E%3Ctext x='32' y='43' font-size='26' font-family='Arial' font-weight='bold' fill='%23fff' text-anchor='middle'%3E91%3C/text%3E%3C/svg%3E">
+<style>
+  :root{
+    --primary:#1f4fd8;
+    --primary-dark:#153a9e;
+    --primary-soft:#e8eeff;
+    --accent:#0fb5a5;
+    --ink:#141b2d;
+    --ink-2:#3c4763;
+    --ink-3:#6b7794;
+    --line:#dfe4f0;
+    --bg:#f5f7fc;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(20,27,45,.08);
+    --max:1180px;
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary);text-decoration:none;}
+  a:hover{color:var(--primary-dark);}
+  h1,h2,h3,h4{margin:0 0 .6em;line-height:1.3;font-weight:700;letter-spacing:.2px;}
+  h1{font-size:clamp(1.7rem,4.2vw,2.9rem);}
+  h2{font-size:clamp(1.35rem,2.8vw,2rem);}
+  h3{font-size:clamp(1.08rem,2vw,1.3rem);}
+  p{margin:0 0 1em;color:var(--ink-2);}
+  .wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 20px;}
+  .eyebrow{
+    display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+    color:var(--primary);background:var(--primary-soft);
+    padding:.3em .9em;border-radius:999px;margin-bottom:1em;
+  }
+  .btn{
+    display:inline-flex;align-items:center;justify-content:center;gap:.5em;
+    padding:.78em 1.6em;border-radius:999px;font-weight:600;font-size:.95rem;
+    border:1.5px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+    font-family:inherit;
+  }
+  .btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 20px rgba(31,79,216,.28);}
+  .btn-primary:hover{background:var(--primary-dark);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:#fff;color:var(--primary);border-color:var(--line);}
+  .btn-ghost:hover{border-color:var(--primary);color:var(--primary-dark);transform:translateY(-2px);}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px;}
+
+  /* ---------- header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;justify-content:space-between;gap:1rem;
+    height:70px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;font-weight:800;
+    font-size:1.18rem;color:var(--ink);letter-spacing:.5px;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;flex:none;
+    background:linear-gradient(135deg,var(--primary),#4374f0);
+    color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+  }
+  .logo:hover{color:var(--primary-dark);}
+  nav.main ul{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0;}
+  nav.main a{
+    color:var(--ink-2);font-size:.94rem;font-weight:500;padding:.3em 0;position:relative;
+  }
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;background:var(--primary);
+    transition:width .25s;
+  }
+  nav.main a:hover{color:var(--primary);}
+  nav.main a:hover::after{width:100%;}
+  .nav-cta{display:flex;align-items:center;gap:.7rem;}
+  .hamburger{
+    display:none;width:44px;height:44px;border-radius:12px;border:1px solid var(--line);
+    background:#fff;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;
+  }
+  .hamburger span{display:block;width:20px;height:2px;background:var(--ink);transition:.25s;border-radius:2px;}
+  .hamburger.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .hamburger.active span:nth-child(2){opacity:0;}
+  .hamburger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+
+  /* ---------- hero ---------- */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(150deg,#12235e 0%,#1f4fd8 58%,#2f7ae5 100%);
+    color:#fff;padding:clamp(3rem,7vw,5.5rem) 0 clamp(3rem,6vw,4.5rem);
+  }
+  .hero::before{
+    content:"";position:absolute;inset:0;
+    background:
+      radial-gradient(circle at 12% 18%,rgba(15,181,165,.35),transparent 40%),
+      radial-gradient(circle at 88% 82%,rgba(255,255,255,.16),transparent 46%);
+    pointer-events:none;
+  }
+  .hero .wrap{position:relative;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+  .hero h1{color:#fff;margin-bottom:.45em;}
+  .hero h1 em{font-style:normal;color:#8ff0e3;}
+  .hero p.lead{color:#d9e3ff;font-size:clamp(1rem,1.6vw,1.12rem);max-width:34em;}
+  .hero .eyebrow{background:rgba(255,255,255,.14);color:#bfe9ff;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+  .hero .btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.42);}
+  .hero .btn-ghost:hover{background:rgba(255,255,255,.22);color:#fff;border-color:#fff;}
+  .hero-stats{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem;
+    border-top:1px solid rgba(255,255,255,.18);padding-top:1.4rem;
+  }
+  .hero-stats strong{display:block;font-size:clamp(1.2rem,2.4vw,1.6rem);color:#8ff0e3;}
+  .hero-stats span{font-size:.82rem;color:#c6d3f2;letter-spacing:.04em;}
+  .hero-visual{
+    background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+    border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+  }
+  .bar-row{display:flex;align-items:center;gap:.7rem;font-size:.8rem;color:#cfe0ff;margin-bottom:.85rem;}
+  .bar-track{flex:1;height:9px;border-radius:999px;background:rgba(255,255,255,.16);overflow:hidden;}
+  .bar-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,#8ff0e3,#5fa8ff);width:0;transition:width 1.2s ease;}
+  .console{
+    margin-top:.4rem;background:rgba(8,16,42,.55);border-radius:12px;padding:.9rem 1rem;
+    font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;color:#9fe8dd;line-height:1.9;
+  }
+  .console b{color:#fff;font-weight:600;}
+  .console .ok{color:#7dffb3;}
+
+  /* ---------- section base ---------- */
+  section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+  .sec-head{max-width:44em;margin-bottom:2rem;}
+  .sec-head p{margin-bottom:0;}
+
+  /* ---------- plan cards ---------- */
+  .grid-plans{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+  .plan{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.6rem 1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;
+    display:flex;flex-direction:column;
+  }
+  .plan:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b9c9f5;}
+  .plan .tag{
+    align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+    background:var(--primary-soft);color:var(--primary);padding:.22em .8em;border-radius:999px;margin-bottom:.8rem;
+  }
+  .plan h3{margin-bottom:.3rem;}
+  .plan .price{font-size:1.75rem;font-weight:800;color:var(--primary);margin:.4rem 0 .1rem;}
+  .plan .price small{font-size:.78rem;font-weight:500;color:var(--ink-3);}
+  .plan ul{list-style:none;margin:.9rem 0 1.3rem;padding:0;font-size:.9rem;color:var(--ink-2);}
+  .plan ul li{padding:.34rem 0 .34rem 1.4rem;position:relative;border-bottom:1px dashed #eef1f8;}
+  .plan ul li:last-child{border-bottom:0;}
+  .plan ul li::before{
+    content:"";position:absolute;left:0;top:.95em;width:7px;height:7px;border-radius:50%;
+    background:var(--accent);
+  }
+  .plan .btn{margin-top:auto;width:100%;}
+  .plan .btn.is-active{background:var(--accent);color:#fff;box-shadow:0 8px 18px rgba(15,181,165,.3);}
+
+  /* ---------- filters ---------- */
+  .filter-bar{
+    display:flex;flex-wrap:wrap;align-items:center;gap:.6rem;margin-bottom:1.6rem;
+  }
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-2);
+    padding:.42em 1.1em;border-radius:999px;font-size:.86rem;cursor:pointer;
+    font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary);}
+  .chip.active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 14px rgba(31,79,216,.22);}
+  .search-box{
+    margin-left:auto;display:flex;align-items:center;gap:.5rem;background:#fff;
+    border:1px solid var(--line);border-radius:999px;padding:.34rem .34rem .34rem 1rem;min-width:230px;
+  }
+  .search-box input{
+    border:0;outline:none;font-family:inherit;font-size:.88rem;flex:1;background:transparent;color:var(--ink);min-width:0;
+  }
+  .search-box button{
+    border:0;background:var(--primary);color:#fff;border-radius:999px;
+    padding:.4em 1em;font-size:.82rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .search-box button:hover{background:var(--primary-dark);}
+  .filter-empty{
+    display:none;padding:2rem;text-align:center;color:var(--ink-3);
+    background:#fff;border:1px dashed var(--line);border-radius:var(--radius);
+  }
+  .filter-empty.show{display:block;}
+
+  /* ---------- nodes table-ish cards ---------- */
+  .grid-nodes{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
+  .node{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.1rem;
+    transition:transform .2s,box-shadow .2s;
+  }
+  .node:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+  .node .city{font-weight:700;display:flex;justify-content:space-between;align-items:center;font-size:.96rem;}
+  .node .lat{font-size:.74rem;color:var(--accent);background:rgba(15,181,165,.1);padding:.1em .6em;border-radius:999px;font-weight:600;}
+  .node p{margin:.5rem 0 0;font-size:.82rem;color:var(--ink-3);}
+
+  /* ---------- scenario ---------- */
+  .scenarios{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+  .scenario{
+    display:flex;gap:1.1rem;background:#fff;border:1px solid var(--line);
+    border-radius:var(--radius);padding:1.4rem;transition:border-color .2s,box-shadow .2s;
+  }
+  .scenario:hover{border-color:#b9c9f5;box-shadow:var(--shadow);}
+  .scenario .ico{
+    flex:none;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;
+    background:var(--primary-soft);color:var(--primary);font-weight:800;font-size:1rem;
+  }
+  .scenario h3{font-size:1.06rem;margin-bottom:.3rem;}
+  .scenario p{font-size:.9rem;margin:0;}
+
+  /* ---------- article list ---------- */
+  .articles{display:grid;grid-template-columns:1.35fr .65fr;gap:1.6rem;align-items:start;}
+  .post-list{display:grid;gap:1.1rem;}
+  .post{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.3rem 1.4rem;transition:box-shadow .2s,transform .2s;
+  }
+  .post:hover{box-shadow:var(--shadow);transform:translateY(-2px);}
+  .post .meta{font-size:.78rem;color:var(--ink-3);letter-spacing:.03em;margin-bottom:.4rem;}
+  .post h3{font-size:1.06rem;margin-bottom:.35rem;}
+  .post p{font-size:.9rem;margin:0 0 .8rem;}
+  .post-actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;}
+  .mini-btn{
+    display:inline-flex;align-items:center;gap:.35em;border:1px solid var(--line);
+    background:#fff;color:var(--ink-2);border-radius:999px;padding:.3em .9em;
+    font-size:.8rem;cursor:pointer;font-family:inherit;transition:.2s;
+  }
+  .mini-btn:hover{border-color:var(--primary);color:var(--primary);}
+  .mini-btn.liked{background:#fff0f3;border-color:#f2a3b6;color:#d6335c;}
+  .mini-btn.saved{background:#eefaf7;border-color:#8fded2;color:#0a8577;}
+  .aside-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;margin-bottom:1.2rem;
+  }
+  .aside-card h3{font-size:1.02rem;}
+  .aside-card ul{margin:0;padding-left:1.1rem;font-size:.88rem;color:var(--ink-2);}
+  .aside-card ul li{margin-bottom:.5rem;}
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-item:last-child{border-bottom:0;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;font-family:inherit;
+    font-size:.94rem;font-weight:600;color:var(--ink);padding:.85rem 0;cursor:pointer;
+    display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  }
+  .faq-q .plus{color:var(--primary);font-size:1.15rem;transition:transform .25s;flex:none;}
+  .faq-item.open .faq-q .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+  .faq-a p{font-size:.88rem;margin:0 0 .9rem;color:var(--ink-2);}
+
+  /* ---------- cta ---------- */
+  .cta-band{
+    background:linear-gradient(120deg,#12235e,#1f4fd8);color:#fff;border-radius:22px;
+    padding:clamp(1.8rem,4vw,3rem);display:flex;flex-wrap:wrap;gap:1.5rem;
+    align-items:center;justify-content:space-between;
+  }
+  .cta-band h2{color:#fff;margin-bottom:.3rem;}
+  .cta-band p{color:#c9d8ff;margin:0;max-width:38em;}
+  .cta-band .btn-primary{background:#fff;color:var(--primary);box-shadow:none;}
+  .cta-band .btn-primary:hover{background:#e8eeff;color:var(--primary-dark);}
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:#0e1730;color:#a9b6d4;padding:3rem 0 1.6rem;margin-top:1rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem;}
+  footer.site ul{list-style:none;margin:0;padding:0;font-size:.86rem;}
+  footer.site ul li{margin-bottom:.5rem;}
+  footer.site a{color:#a9b6d4;}
+  footer.site a:hover{color:#8ff0e3;}
+  footer.site .logo{color:#fff;margin-bottom:.8rem;}
+  footer.site p{color:#8593b3;font-size:.84rem;}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#7c89a8;
+  }
+
+  /* ---------- misc ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+    background:#141b2d;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.86rem;
+    opacity:0;pointer-events:none;transition:.3s;z-index:120;box-shadow:0 10px 25px rgba(0,0,0,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #toTop{
+    position:fixed;right:22px;bottom:22px;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:0 10px 22px rgba(31,79,216,.36);opacity:0;pointer-events:none;transition:.3s;z-index:90;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--primary-dark);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(14,23,48,.55);display:none;place-items:center;
+    padding:1.2rem;z-index:130;
+  }
+  .modal-mask.show{display:grid;}
+  .modal{
+    background:#fff;border-radius:18px;max-width:460px;width:100%;padding:1.8rem;position:relative;
+    box-shadow:0 24px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{margin-bottom:.5rem;}
+  .modal p{font-size:.9rem;}
+  .modal .close{
+    position:absolute;right:14px;top:12px;border:0;background:#f1f4fb;width:32px;height:32px;
+    border-radius:50%;cursor:pointer;font-size:1rem;color:var(--ink-2);
+  }
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:.7em .9em;
+    font-family:inherit;font-size:.9rem;margin-bottom:.8rem;resize:vertical;color:var(--ink);
+  }
+  .modal input:focus,.modal textarea:focus{outline:2px solid var(--primary);border-color:transparent;}
+
+  @media (max-width:1024px){
+    .hero .wrap{grid-template-columns:1fr;}
+    .hero-visual{max-width:560px;}
+    .grid-plans{grid-template-columns:repeat(2,1fr);}
+    .grid-nodes{grid-template-columns:repeat(2,1fr);}
+    .articles{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    nav.main{
+      position:absolute;top:70px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;box-shadow:0 16px 26px rgba(20,27,45,.08);
+    }
+    nav.main.open{max-height:420px;}
+    nav.main ul{flex-direction:column;gap:0;padding:.6rem 1.2rem 1.2rem;}
+    nav.main ul li{border-bottom:1px solid #f0f3fa;}
+    nav.main ul li:last-child{border-bottom:0;}
+    nav.main a{display:block;padding:.85rem 0;font-size:.98rem;}
+    .hamburger{display:flex;}
+    .nav-cta .btn{display:none;}
+    .grid-plans{grid-template-columns:1fr;}
+    .scenarios{grid-template-columns:1fr;}
+    .search-box{margin-left:0;width:100%;}
+    .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem;}
+    .cta-band{flex-direction:column;align-items:flex-start;}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:480px){
+    .grid-nodes{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-stats{grid-template-columns:1fr;text-align:left;}
+    .hero-stats > div{display:flex;align-items:baseline;gap:.6rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="91xyz服务器 首页">
+      <span class="mark" aria-hidden="true">91</span>91xyz服务器
+    </a>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#plans">机型方案</a></li>
+        <li><a href="#nodes">节点分布</a></li>
+        <li><a href="#scenarios">适用场景</a></li>
+        <li><a href="#insights">运维观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="nav-cta">
+      <a class="btn btn-primary" href="#contact">获取配置建议</a>
+      <button class="hamburger" id="hamburger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap">
+      <div>
+        <span class="eyebrow">企业级算力基础设施</span>
+        <h1 id="heroTitle">91xyz服务器，为业务增长提供<em>稳定算力底座</em></h1>
+        <p class="lead">从轻量云服务器到高防独立物理机，91xyz服务器以多地域节点、弹性带宽与可视化监控，支撑跨境业务、游戏后端、电商大促与数据服务等长期在线场景，让每一次访问都有确定的响应。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#plans">查看机型方案</a>
+          <a class="btn btn-ghost" href="#nodes">了解节点分布</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12</strong><span>可用地域节点</span></div>
+          <div><strong>99.95%</strong><span>年度可用性目标</span></div>
+          <div><strong>7×24</strong><span>技术值守响应</span></div>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="bar-row"><span>CPU 负载</span><div class="bar-track"><div class="bar-fill" data-w="42%"></div></div><span>42%</span></div>
+        <div class="bar-row"><span>内存占用</span><div class="bar-track"><div class="bar-fill" data-w="63%"></div></div><span>63%</span></div>
+        <div class="bar-row"><span>带宽峰值</span><div class="bar-track"><div class="bar-fill" data-w="78%"></div></div><span>78%</span></div>
+        <div class="console">
+          <div><b>91xyz-server</b> ~ status</div>
+          <div>node: shanghai-edge-03 <span class="ok">online</span></div>
+          <div>uptime: 214 days 07:42</div>
+          <div>ddos-shield: <span class="ok">enabled</span></div>
+          <div>backup: 03:00 auto snapshot</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLANS -->
+  <section id="plans" aria-labelledby="plansTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">机型方案</span>
+        <h2 id="plansTitle">按负载选择 91xyz服务器 配置</h2>
+        <p>不同业务对算力的诉求差异明显：内容站点重在稳定与带宽，游戏后端看重低时延与突发处理，电商大促则关注弹性扩容与防护能力。下面三类方案覆盖了大多数常见起点。</p>
+      </div>
+      <div class="grid-plans">
+        <article class="plan">
+          <span class="tag">入门 · 轻量</span>
+          <h3>云服务器 轻量版</h3>
+          <div class="price">¥96<small> / 月起</small></div>
+          <ul>
+            <li>2 核 vCPU · 4GB 内存</li>
+            <li>80GB 高效云盘 · 5Mbps 带宽</li>
+            <li>适合企业官网与内容站</li>
+            <li>免费快照与基础监控</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="轻量版">选择此方案</button>
+        </article>
+        <article class="plan">
+          <span class="tag">进阶 · 均衡</span>
+          <h3>云服务器 性能版</h3>
+          <div class="price">¥268<small> / 月起</small></div>
+          <ul>
+            <li>4 核 vCPU · 8GB 内存</li>
+            <li>200GB SSD 云盘 · 20Mbps 带宽</li>
+            <li>适合小程序后端与中型应用</li>
+            <li>含 30Gbps 基础防护</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="性能版">选择此方案</button>
+        </article>
+        <article class="plan">
+          <span class="tag">企业 · 高防</span>
+          <h3>独立物理机 高防版</h3>
+          <div class="price">¥899<small> / 月起</small></div>
+          <ul>
+            <li>至强 8 核 · 32GB 内存 · 1TB SSD</li>
+            <li>100Mbps 独享带宽 · BGP 多线</li>
+            <li>适合游戏后端与跨境业务</li>
+            <li>含 200Gbps 高防清洗能力</li>
+          </ul>
+          <button class="btn btn-ghost plan-btn" data-plan="高防版">选择此方案</button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- NODES + filter -->
+  <section id="nodes" aria-labelledby="nodesTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">节点与线路</span>
+        <h2 id="nodesTitle">91xyz服务器 的多地域接入网络</h2>
+        <p>节点质量决定真实体验。91xyz服务器在华东、华南、华北及境外多个方向部署接入点，结合 BGP 多线与智能回源策略，减少跨网绕行带来的抖动。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="节点筛选">
+        <button class="chip active" data-filter="all">全部节点</button>
+        <button class="chip" data-filter="cn">中国大陆</button>
+        <button class="chip" data-filter="oversea">境外接入</button>
+        <button class="chip" data-filter="defense">高防节点</button>
+        <div class="search-box">
+          <input type="search" id="nodeSearch" placeholder="搜索城市或线路" aria-label="搜索节点">
+          <button type="button" id="nodeSearchBtn">筛选</button>
+        </div>
+      </div>
+
+      <div class="grid-nodes" id="nodeGrid">
+        <article class="node" data-cat="cn" data-name="上海 华东 电信 联通 移动">
+          <div class="city">上海 <span class="lat">12ms</span></div>
+          <p>华东核心接入，BGP 三线，适合电商与内容分发。</p>
+        </article>
+        <article class="node" data-cat="cn" data-name="杭州 华东 阿里 云 内容站">
+          <div class="city">杭州 <span class="lat">14ms</span></div>
+          <p>面向内容站与小程序后端，链路稳定，回源快。</p>
+        </article>
+        <article class="node" data-cat="cn" data-name="深圳 华南 游戏 低延迟">
+          <div class="city">深圳 <span class="lat">10ms</span></div>
+          <p>华南低时延节点，适合游戏后端与实时通信。</p>
+        </article>
+        <article class="node" data-cat="cn defense" data-name="广州 高防 清洗 电商">
+          <div class="city">广州 <span class="lat">13ms</span></div>
+          <p>高防清洗节点，具备大流量攻击的基础抵御能力。</p>
+        </article>
+        <article class="node" data-cat="cn" data-name="北京 华北 企业 官网">
+          <div class="city">北京 <span class="lat">18ms</span></div>
+          <p>华北接入点，适合企业官网与政企类展示站点。</p>
+        </article>
+        <article class="node" data-cat="oversea" data-name="香港 境外 跨境 业务">
+          <div class="city">香港 <span class="lat">28ms</span></div>
+          <p>境外接入，面向跨境业务与海外用户访问加速。</p>
+        </article>
+        <article class="node" data-cat="oversea defense" data-name="新加坡 东南亚 高防 清洗">
+          <div class="city">新加坡 <span class="lat">46ms</span></div>
+          <p>东南亚方向节点，支持高防清洗与弹性带宽。</p>
+        </article>
+        <article class="node" data-cat="oversea" data-name="东京 日本 亚太 内容">
+          <div class="city">东京 <span class="lat">52ms</span></div>
+          <p>亚太内容节点，适合面向日韩方向的访问分发。</p>
+        </article>
+      </div>
+      <div class="filter-empty" id="filterEmpty">没有匹配的节点，试试「上海」「高防」等关键词。</div>
+    </div>
+  </section>
+
+  <!-- SCENARIOS -->
+  <section id="scenarios" aria-labelledby="scTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">适用场景</span>
+        <h2 id="scTitle">91xyz服务器 能承接哪些业务形态</h2>
+        <p>服务器不是孤立的产品，它需要与业务节奏匹配。以下四类场景是 91xyz服务器 在实际部署中最常被选择的组合方式，配置思路可以直接参考。</p>
+      </div>
+      <div class="scenarios">
+        <article class="scenario">
+          <div class="ico" aria-hidden="true">站</div>
+          <div>
+            <h3>企业官网与内容平台</h3>
+            <p>访问量存在明显峰谷，强调稳定与带宽弹性。轻量版云服务器配合免费快照即可支撑从上线到增长的完整阶段，日常运维成本可控。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="ico" aria-hidden="true">游</div>
+          <div>
+            <h3>游戏后端与实时服务</h3>
+            <p>对时延敏感，需要与玩家分布匹配的节点。深圳、上海等低时延节点配合性能版机型，可有效减少同步延迟与掉线率。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="ico" aria-hidden="true">商</div>
+          <div>
+            <h3>电商大促与秒杀</h3>
+            <p>瞬时并发高、攻击风险集中在活动期。高防物理机搭配弹性带宽与清洗策略，可在流量洪峰到来时保持核心链路可用。</p>
+          </div>
+        </article>
+        <article class="scenario">
+          <div class="ico" aria-hidden="true">跨</div>
+          <div>
+            <h3>跨境业务与海外访问</h3>
+            <p>海外用户访问体验依赖就近接入。香港、新加坡等境外节点结合智能回源，可缓解长链路带来的首屏延迟问题。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" aria-labelledby="insTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">运维观察</span>
+        <h2 id="insTitle">来自 91xyz服务器 的一线部署笔记</h2>
+        <p>真实的运维经验往往藏在上线之后的细节里。这里汇聚了几篇围绕 91xyz服务器 配置、优化与防护的实践记录，按需取用。</p>
+      </div>
+
+      <div class="articles">
+        <div class="post-list">
+
+          <article class="post">
+            <div class="meta">2026-11-18 · 配置选型 · 阅读 2.4k</div>
+            <h3>从 2 核到 8 核：如何判断 91xyz服务器 该升配了</h3>
+            <p>升配不是拍脑袋决定。观察连续三天的 CPU 峰值、内存暂用率和磁盘 IO 等待时间，若 CPU 长期高位而 IO 空闲，说明瓶颈在计算，优先考虑性能版；若两者同时吃紧，再考虑独立物理机。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="86">▲ <span class="cnt">86</span> 有用</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://example.com/91xyz-scaling">复制链接</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="meta">2026-11-26 · 安全防护 · 阅读 3.1k</div>
+            <h3>高防节点上线后，91xyz服务器 还该做哪些加固</h3>
+            <p>高防解决的是流量层问题，业务层仍需自身防护。建议开启登录失败锁定、限制管理端口来源、对关键接口做频率限制，这三步能在清洗之外进一步降低风险暴露面。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="142">▲ <span class="cnt">142</span> 有用</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://example.com/91xyz-hardening">复制链接</button>
+            </div>
+          </article>
+
+          <article class="post">
+            <div class="meta">2026-12-01 · 网络优化 · 阅读 1.8k</div>
+            <h3>跨境访问变慢时，如何用 91xyz服务器 节点做调度</h3>
+            <p>跨境延迟受路由影响极大。可以通过在香港与新加坡节点之间做健康检查与权重调度，将不同地区的访客引向就近接入，再统一回源到主业务节点，兼顾体验与数据一致性。</p>
+            <div class="post-actions">
+              <button class="mini-btn like-btn" data-count="67">▲ <span class="cnt">67</span> 有用</button>
+              <button class="mini-btn save-btn">☆ 收藏</button>
+              <button class="mini-btn copy-btn" data-link="https://example.com/91xyz-crossborder">复制链接</button>
+            </div>
+          </article>
+
+        </div>
+
+        <aside>
+          <div class="aside-card">
+            <h3>部署检查清单</h3>
+            <ul>
+              <li>系统镜像与内核版本是否与业务匹配</li>
+              <li>安全组是否仅开放必要端口</li>
+              <li>是否已配置自动快照与异地备份</li>
+              <li>带宽峰值是否设置告警阈值</li>
+              <li>是否部署了可用的监控与日志收集</li>
+            </ul>
+          </div>
+          <div class="aside-card">
+            <h3>热门标签</h3>
+            <div class="filter-bar" style="margin-bottom:0">
+              <button class="chip">低时延</button>
+              <button class="chip">高防清洗</button>
+              <button class="chip">弹性带宽</button>
+              <button class="chip">跨境加速</button>
+            </div>
+          </div>
+          <div class="aside-card">
+            <h3>需要一次配置评估？</h3>
+            <p style="font-size:.88rem;">把你的并发量、预算与所在地区告诉我们，技术同学会给出一个可直接落地的机型建议。</p>
+            <button class="btn btn-primary" id="openConsult" style="width:100%">提交评估需求</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于 91xyz服务器 的常见疑问</h2>
+        <p>下面整理了在选型与迁移过程中最常被问到的问题，若仍未覆盖，可以通过页面底部的入口继续咨询。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">91xyz服务器的云服务器与物理机怎么选？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>业务处在快速试错阶段、需要频繁调整配置时，优先选择云服务器，扩容与镜像迁移更灵活；当负载长期稳定且对独占资源有明确要求，比如高并发游戏后端或大数据处理，独立物理机能提供更确定的性能与成本曲线。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">高防节点的清洗能力如何触发？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>当流量超过设定阈值时，系统会自动把异常流量牵引至清洗中心，识别并过滤攻击特征后回注正常流量。日常业务访问不受影响，触发的告警也会同步到监控面板，便于事后复盘。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">已有站点迁移到 91xyz服务器 会中断吗？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>通常采用先部署后切流量的方式：在新服务器上完成环境搭建与数据同步，通过修改解析或负载权重逐步引流，观察稳定后再下线旧环境，整个过程可以做到业务感知极小。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">带宽超出套餐后如何计费？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>支持固定带宽与弹性带宽两种模式。流量波动明显的业务建议选择弹性带宽，按实际峰值计费，避免为偶发高峰长期支付闲置成本；如果峰值长期稳定，则固定带宽更划算。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否提供运维支持与故障响应？<span class="plus" aria-hidden="true">+</span></button>
+        <div class="faq-a"><p>提供 7×24 小时技术值守，硬件与网络层问题由平台侧处理；系统内部的配置与业务问题可通过工单获得建议。重大故障会同步处理进度，直到恢复服务。</p></div>
+      </div>
+
+      <div class="cta-band" id="contact" style="margin-top:2.4rem">
+        <div>
+          <h2>让 91xyz服务器 先帮你算一遍</h2>
+          <p>提交业务规模与访问地域，我们会给出机型、节点与防护组合建议，并附上预估成本，减少反复试错的成本。</p>
+        </div>
+        <button class="btn btn-primary" id="openConsult2">提交需求</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo"><span class="mark" aria-hidden="true">91</span>91xyz服务器</div>
+        <p>以多地域节点与弹性算力，支撑长期在线的业务系统。稳定、可预期、可持续扩容，是 91xyz服务器 始终关注的三件事。</p>
+      </div>
+      <div>
+        <h4>产品</h4>
+        <ul>
+          <li><a href="#plans">云服务器</a></li>
+          <li><a href="#plans">高防物理机</a></li>
+          <li><a href="#nodes">节点与线路</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>支持</h4>
+        <ul>
+          <li><a href="#insights">运维观察</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">需求评估</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系</h4>
+        <ul>
+          <li>技术值守：7×24 小时</li>
+          <li>邮箱：support@91xyz.example</li>
+          <li>工单响应：30 分钟内</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 91xyz服务器 · 企业级云与物理机服务</span>
+      <span>本页信息用于展示 91xyz服务器 的机型与节点能力</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="consultModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="close" id="closeModal" aria-label="关闭">✕</button>
+    <h3 id="modalTitle">提交 91xyz服务器 配置评估</h3>
+    <p>填写简要信息，我们会根据并发规模与访问地域给出机型建议。</p>
+    <form id="consultForm">
+      <input type="text" name="name" placeholder="称呼" required>
+      <input type="text" name="contact" placeholder="联系方式（邮箱或手机）" required>
+      <textarea name="need" rows="3" placeholder="业务类型、预估并发、目标地区"></textarea>
+      <button class="btn btn-primary" type="submit" style="width:100%">提交评估需求</button>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "91xyz服务器",
+      "url": "https://www.91xyz.example",
+      "description": "91xyz服务器提供企业级云服务器、高防云主机与独立物理机租用，覆盖多地域节点与跨境业务场景。",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "technical support",
+        "email": "support@91xyz.example",
+        "availableLanguage": "zh-CN"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "name": "91xyz服务器",
+      "url": "https://www.91xyz.example",
+      "inLanguage": "zh-CN",
+      "description": "91xyz服务器官方网站，介绍云服务器、高防物理机、节点分布与适用场景。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 1. 移动端导航折叠 */
+  var hamburger = document.getElementById('hamburger');
+  var mainNav = document.getElementById('mainNav');
+  hamburger.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    hamburger.classList.toggle('active', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    hamburger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainNav.classList.remove('open');
+      hamburger.classList.remove('active');
+      hamburger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Toast 工具 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 2. 节点筛选与搜索 */
+  var chips = document.querySelectorAll('#nodes .chip');
+  var nodes = document.querySelectorAll('#nodeGrid .node');
+  var searchInput = document.getElementById('nodeSearch');
+  var emptyBox = document.getElementById('filterEmpty');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    nodes.forEach(function(node){
+      var cat = node.getAttribute('data-cat') || '';
+      var name = (node.getAttribute('data-name') || '') + (node.textContent || '');
+      var catOk = currentFilter === 'all' || cat.indexOf(currentFilter) !== -1 ||
+                  (currentFilter === 'defense' && cat.indexOf('defense') !== -1);
+      var textOk = q === '' || name.toLowerCase().indexOf(q) !== -1;
+      var show = catOk && textOk;
+      node.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyBox.classList.toggle('show', visible === 0);
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  document.getElementById('nodeSearchBtn').addEventListener('click', function(){
+    applyFilter();
+    showToast(searchInput.value.trim() ? '已按「' + searchInput.value.trim() + '」筛选节点' : '已显示全部节点');
+  });
+
+  /* 3. 方案按钮选中状态 */
+  document.querySelectorAll('.plan-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var group = document.querySelectorAll('.plan-btn');
+      var wasActive = btn.classList.contains('is-active');
+      group.forEach(function(b){
+        b.classList.remove('is-active');
+        b.textContent = '选择此' + (b.closest('.plan').querySelector('h3').textContent.indexOf('物理机') !== -1 ? '方案' : '方案');
+      });
+      if(!wasActive){
+        btn.classList.add('is-active');
+        btn.textContent = '已选择 · ' + btn.getAttribute('data-plan');
+        showToast('已加入对比：' + btn.getAttribute('data-plan') + '，可继续咨询配置');
+      } else {
+        showToast('已取消选择');
+      }
+    });
+  });
+
+  /* 4. 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var cnt = btn.querySelector('.cnt');
+      var n = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      if(liked){
+        n += 1;
+        cnt.textContent = n;
+        btn.setAttribute('aria-pressed','true');
+        showToast('感谢认可，已记录你的「有用」');
+      } else {
+        n -= 1;
+        cnt.textContent = n;
+        btn.setAttribute('aria-pressed','false');
+      }
+    });
+  });
+
+  /* 5. 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇部署笔记' : '已取消收藏');
+    });
+  });
+
+  /* 6. 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      function done(){ showToast('链接已复制到剪贴板'); }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(done, function(){ showToast('复制失败，请手动选择链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = link;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动选择链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* 7. FAQ 折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 20) + 'px' : '0px';
+    });
+  });
+
+  /* 8. 咨询弹窗 */
+  var modal = document.getElementById('consultModal');
+  var closeBtn = document.getElementById('closeModal');
+  var lastFocus = null;
+  function openModal(){
+    lastFocus = document.activeElement;
+    modal.classList.add('show');
+    modal.setAttribute('aria-hidden','false');
+    var first = modal.querySelector('input');
+    if(first) first.focus();
+  }
+  function closeModal(){
+    modal.classList.remove('show');
+    modal.setAttribute('aria-hidden','true');
+    if(lastFocus) lastFocus.focus();
+  }
+  document.getElementById('openConsult').addEventListener('click', openModal);
+  document.getElementById('openConsult2').addEventListener('click', openModal);
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && modal.classList.contains('show')) closeModal();
+  });
+  document.getElementById('consultForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal();
+    showToast('需求已提交，技术同学会尽快联系你');
+    this.reset();
+  });
+
+  /* 9. 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 10. hero 进度条动画 */
+  window.addEventListener('load', function(){
+    document.querySelectorAll('.bar-fill').forEach(function(bar){
+      bar.style.width = bar.getAttribute('data-w') || '0%';
+    });
+  });
+})();
+</script>
+</body>
+</html>
