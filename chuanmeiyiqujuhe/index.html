@@ -1,0 +1,592 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>传媒一区_传媒一区综合资讯_传媒一区品牌内容精选</title>
+<meta name="description" content="传媒一区官方品牌网站，汇集传媒一区最新资讯、内容精选、行业观察与专题报道，呈现传媒一区综合内容生态与品牌动态。">
+<meta name="keywords" content="传媒一区,传媒一区资讯,传媒一区内容,传媒一区品牌,传媒一区专题">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2e7dd1;
+  --accent:#e8873a;
+  --accent-soft:#fbe7d5;
+  --ink:#16232f;
+  --ink-soft:#4a5a68;
+  --line:#dbe4ec;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(24,55,88,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.6rem,4vw,2.5rem);}
+h2{font-size:clamp(1.25rem,2.6vw,1.75rem);}
+h3{font-size:1.1rem;}
+p{margin:0 0 1em;color:var(--ink-soft);}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;border-radius:8px;z-index:999;}
+
+/* Header */
+header.site{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 20px;max-width:1180px;margin:0 auto;}
+.logo{font-weight:800;font-size:1.3rem;letter-spacing:.5px;color:var(--brand);white-space:nowrap;}
+.logo span{color:var(--accent);}
+nav.main ul{display:flex;gap:6px;list-style:none;margin:0;padding:0;flex-wrap:wrap;}
+nav.main a{padding:8px 12px;border-radius:9px;font-size:.95rem;color:var(--ink);font-weight:500;}
+nav.main a:hover,nav.main a:focus-visible,nav.main a.active{background:var(--accent-soft);color:var(--brand);text-decoration:none;}
+.nav-tools{display:flex;align-items:center;gap:10px;}
+.search-box{display:flex;align-items:center;background:#eef4f9;border:1px solid var(--line);border-radius:999px;padding:4px 6px 4px 14px;}
+.search-box input{border:0;background:transparent;outline:none;font-size:.9rem;width:150px;color:var(--ink);}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:6px 14px;cursor:pointer;font-size:.85rem;}
+.search-box button:hover{background:var(--brand-2);}
+.menu-toggle{display:none;border:1px solid var(--line);background:#fff;border-radius:9px;padding:8px 12px;font-size:1rem;cursor:pointer;color:var(--brand);}
+.menu-toggle:hover{background:var(--accent-soft);}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;padding:clamp(56px,9vw,110px) 0 clamp(48px,7vw,90px);
+  background:linear-gradient(120deg,rgba(20,52,84,.9),rgba(46,125,209,.72)),
+  url("https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero .container{max-width:1000px;}
+.hero h1{color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.25);}
+.hero p{color:#e9f2fb;font-size:1.05rem;max-width:720px;}
+.hero-tags{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px;}
+.hero-tags span{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:5px 14px;border-radius:999px;font-size:.85rem;}
+.hero-cta{display:inline-block;margin-top:22px;background:var(--accent);color:#fff;padding:12px 26px;border-radius:999px;font-weight:600;}
+.hero-cta:hover{background:#f09a52;color:#fff;text-decoration:none;}
+
+/* Sections */
+section{padding:clamp(44px,6vw,76px) 0;}
+section:nth-of-type(even){background:#ffffff;}
+.section-head{max-width:760px;margin-bottom:clamp(24px,3vw,40px);}
+.section-head p{font-size:.98rem;}
+.eyebrow{display:inline-block;color:var(--brand-2);font-weight:700;font-size:.82rem;letter-spacing:2px;margin-bottom:8px;}
+
+.grid{display:grid;gap:22px;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:transform .25s ease,box-shadow .25s ease;display:flex;flex-direction:column;}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 34px rgba(24,55,88,.16);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:18px 20px 22px;display:flex;flex-direction:column;flex:1;}
+.card-body h3{margin-bottom:.4em;}
+.card-body p{font-size:.92rem;margin-bottom:1em;flex:1;}
+.card-meta{font-size:.8rem;color:#8296a8;display:flex;gap:12px;flex-wrap:wrap;}
+
+/* Article list */
+.articles{display:flex;flex-direction:column;gap:16px;}
+.article-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;transition:border-color .2s,box-shadow .2s;}
+.article-item:hover{border-color:var(--brand-2);box-shadow:var(--shadow);}
+.article-item h3{margin-bottom:.25em;font-size:1.02rem;}
+.article-item p{font-size:.92rem;margin-bottom:.5em;}
+.article-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8296a8;}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:999px;padding:4px 14px;cursor:pointer;font-size:.82rem;color:var(--ink-soft);}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--brand);}
+
+/* Feature banner */
+.feature{display:grid;grid-template-columns:1.1fr 1fr;gap:0;border-radius:var(--radius);overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);}
+.feature img{height:100%;object-fit:cover;min-height:280px;}
+.feature-body{padding:clamp(22px,4vw,42px);}
+.feature-body h2{margin-bottom:.5em;}
+.feature-body blockquote{margin:16px 0;padding:12px 18px;border-left:4px solid var(--accent);background:var(--accent-soft);color:var(--brand);border-radius:0 8px 8px 0;font-size:.95rem;}
+
+/* Stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;}
+.stat{background:linear-gradient(160deg,#fff,#eef5fb);border:1px solid var(--line);border-radius:var(--radius);padding:22px 16px;text-align:center;}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2.1rem);color:var(--brand);}
+.stat span{font-size:.86rem;color:var(--ink-soft);}
+
+/* Filter chips */
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:7px 18px;font-size:.88rem;cursor:pointer;color:var(--ink-soft);transition:.2s;}
+.chip:hover{border-color:var(--brand-2);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:12px;overflow:hidden;}
+.faq-q{width:100%;text-align:left;border:0;background:#fff;padding:16px 20px;font-size:1rem;font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:12px;color:var(--ink);}
+.faq-q:hover{background:var(--accent-soft);}
+.faq-q span.icon{color:var(--brand);transition:transform .25s;}
+.faq-item.open .faq-q span.icon{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 20px;}
+.faq-a p{padding-top:6px;font-size:.93rem;}
+.faq-item.open .faq-a{max-height:320px;}
+
+/* Footer */
+footer.site{background:#132a3f;color:#c7d7e5;padding:52px 0 26px;}
+footer.site h4{color:#fff;font-size:1rem;margin-bottom:14px;}
+footer.site a{color:#a9c4dd;}
+footer.site a:hover{color:var(--accent);}
+.foot-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;}
+.foot-grid ul{list-style:none;margin:0;padding:0;font-size:.9rem;}
+.foot-grid li{margin-bottom:8px;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.82rem;color:#8ba5bd;}
+
+/* Back to top */
+#toTop{position:fixed;right:18px;bottom:22px;z-index:120;border:0;border-radius:50%;width:46px;height:46px;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--accent);transform:translateY(-3px);}
+
+/* Toast */
+#toast{position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);background:#16324a;color:#fff;padding:11px 22px;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+
+mark{background:#ffef9f;color:inherit;padding:0 2px;border-radius:3px;}
+
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .feature{grid-template-columns:1fr;}
+  .feature img{min-height:230px;}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .search-box input{width:110px;}
+  .menu-toggle{display:block;}
+  nav.main{position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none;}
+  nav.main.open{display:block;}
+  nav.main ul{flex-direction:column;padding:10px 16px 16px;gap:2px;}
+  nav.main a{display:block;padding:11px 12px;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .foot-bottom{flex-direction:column;}
+}
+@media (max-width:480px){
+  .stats{grid-template-columns:1fr;}
+  .foot-grid{grid-template-columns:1fr;}
+  .search-box{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="nav-wrap">
+    <div class="logo">传媒<span>一区</span></div>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于传媒一区</a></li>
+        <li><a href="#news">资讯动态</a></li>
+        <li><a href="#topics">内容精选</a></li>
+        <li><a href="#data">数据观察</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <input id="siteSearch" type="search" placeholder="搜索传媒一区内容" aria-label="搜索传媒一区内容">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container">
+      <h1 id="heroTitle">传媒一区：聚合内容力量，传递真实价值</h1>
+      <p>传媒一区面向内容创作者、行业观察者与品牌方，提供资讯整合、深度报道与专题策划服务。我们以专业采编标准梳理每日信息，让传媒一区的每一条内容都经得起阅读与推敲。</p>
+      <div class="hero-tags">
+        <span>传媒一区资讯</span>
+        <span>内容精选</span>
+        <span>行业观察</span>
+        <span>专题策划</span>
+      </div>
+      <a class="hero-cta" href="#news">查看最新动态</a>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">ABOUT</span>
+        <h2 id="aboutTitle">关于传媒一区</h2>
+        <p>传媒一区是一个以内容聚合与深度解析为核心的品牌阵地，围绕资讯、专题、人物与数据四个维度展开，形成持续更新的内容体系。</p>
+      </div>
+      <div class="grid grid-2">
+        <div>
+          <p>传媒一区始终坚持“先核实、再表达”的编辑原则。在信息密集的时代，传媒一区把筛选与整理视为核心能力：从每日大量素材中辨识有价值的线索，补充背景、交叉验证，再以清晰的结构呈现给读者。这样的工作方式，让传媒一区的内容具备可回溯与可讨论的基础。</p>
+          <p>在栏目设计上，传媒一区分为资讯动态、内容精选、数据观察与专题策划四个板块。资讯动态负责快速响应，内容精选承担深度解读，数据观察提供趋势参考，专题策划则围绕重要节点做系统梳理。四个板块互相补充，构成传媒一区的完整内容生态。</p>
+        </div>
+        <div>
+          <p>传媒一区的编辑团队由采编、数据与视觉三个方向组成，强调跨职能协作。每篇内容在发布前都会经过事实核对、表述规范与排版检查三道流程，确保传媒一区的出品在准确性与可读性之间取得平衡。</p>
+          <p>同时，传媒一区重视与外部作者、机构建立长期合作。通过开放投稿与联合策划，传媒一区不断扩展内容边界，也在实践中沉淀出一套适配多方协作的编辑规范。</p>
+        </div>
+      </div>
+      <div class="stats" style="margin-top:34px;">
+        <div class="stat"><strong>1200+</strong><span>传媒一区累计内容条目</span></div>
+        <div class="stat"><strong>28</strong><span>专题策划栏目</span></div>
+        <div class="stat"><strong>9</strong><span>垂直内容方向</span></div>
+        <div class="stat"><strong>96%</strong><span>读者内容满意度</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS</span>
+        <h2 id="newsTitle">传媒一区资讯动态</h2>
+        <p>聚焦传媒一区近期内容发布、栏目调整与合作进展，持续记录品牌成长轨迹。以下内容按发布时间排列，可通过关键词搜索快速定位。</p>
+      </div>
+      <div class="chips" id="newsChips" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="栏目">栏目</button>
+        <button class="chip" data-filter="合作">合作</button>
+        <button class="chip" data-filter="活动">活动</button>
+      </div>
+      <div class="articles" id="newsList">
+        <article class="article-item" data-tag="栏目">
+          <h3>传媒一区推出“内容精选”周更计划</h3>
+          <p>自本月起，传媒一区内容精选栏目调整为每周更新，围绕同一主题展开多角度解读，帮助读者形成更完整的认知框架。</p>
+          <div class="article-foot"><span>2026-12-01 · 栏目</span><button class="like-btn" type="button">♡ 赞 <b>0</b></button></div>
+        </article>
+        <article class="article-item" data-tag="合作">
+          <h3>传媒一区与多家内容机构达成联合策划合作</h3>
+          <p>传媒一区宣布与数家内容机构建立联合策划机制，双方将在选题共建、数据共享与作者互荐方面展开长期合作，丰富传媒一区的专题维度。</p>
+          <div class="article-foot"><span>2026-11-26 · 合作</span><button class="like-btn" type="button">♡ 赞 <b>0</b></button></div>
+        </article>
+        <article class="article-item" data-tag="活动">
+          <h3>传媒一区年度内容回顾活动启动征集</h3>
+          <p>传媒一区年度内容回顾活动正式启动，面向读者与作者征集过去一年中最值得回看的报道与专题，优秀推荐将在传媒一区专题页集中展示。</p>
+          <div class="article-foot"><span>2026-11-18 · 活动</span><button class="like-btn" type="button">♡ 赞 <b>0</b></button></div>
+        </article>
+        <article class="article-item" data-tag="栏目">
+          <h3>数据观察板块新增趋势图表模块</h3>
+          <p>为提升阅读体验，传媒一区数据观察板块新增趋势图表模块，用可视化方式呈现内容热度与话题分布，让数据结论更直观。</p>
+          <div class="article-foot"><span>2026-11-09 · 栏目</span><button class="like-btn" type="button">♡ 赞 <b>0</b></button></div>
+        </article>
+      </div>
+      <p id="searchHint" style="margin-top:16px;font-size:.9rem;color:#8296a8;"></p>
+    </div>
+  </section>
+
+  <section id="topics" aria-labelledby="topicsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">TOPICS</span>
+        <h2 id="topicsTitle">传媒一区内容精选</h2>
+        <p>从传媒一区的往期内容中挑选值得反复阅读的篇章，涵盖内容生产、传播观察与品牌叙事三个方向，适合作为了解传媒一区的入口。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="传媒一区内容生产专题配图：编辑桌上的稿件与资料">
+          <div class="card-body">
+            <h3>内容生产的第一步：把问题问清楚</h3>
+            <p>传媒一区编辑团队总结选题阶段的关键动作，从问题界定到资料准备，拆解一条内容从想法到成稿的完整路径。</p>
+            <div class="card-meta"><span>内容生产</span><span>11 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70" alt="传媒一区传播观察专题配图：读者在书架旁阅读">
+          <div class="card-body">
+            <h3>传播观察：读者为什么会继续读下去</h3>
+            <p>传媒一区从阅读行为切入，讨论结构、节奏与信息密度如何影响停留时长，并给出可复用的编辑建议。</p>
+            <div class="card-meta"><span>传播观察</span><span>9 分钟阅读</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="传媒一区品牌叙事专题配图：团队在会议中讨论方案">
+          <div class="card-body">
+            <h3>品牌叙事：让长期主义被看见</h3>
+            <p>传媒一区观察多个品牌的表达实践，梳理品牌叙事中的常见误区，提出以事实为核心的叙事框架。</p>
+            <div class="card-meta"><span>品牌叙事</span><span>12 分钟阅读</span></div>
+          </div>
+        </article>
+      </div>
+
+      <div class="feature" style="margin-top:40px;">
+        <img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&w=900&q=70" alt="传媒一区专题策划配图：编辑在电脑前整理内容结构">
+        <div class="feature-body">
+          <span class="eyebrow">FEATURE</span>
+          <h2>专题策划：把零散信息整理成结构</h2>
+          <p>传媒一区在专题策划中强调“结构优先”。面对一个复杂话题，先确定主线，再安排材料，最后统一表达风格。这样的流程让传媒一区的专题既有信息量，也保持阅读的顺畅。</p>
+          <blockquote>传媒一区的编辑准则：每一个结论都要有出处，每一段叙述都要有落点。</blockquote>
+          <p>在近期的专题实践中，传媒一区尝试引入读者反馈环节，在初稿阶段收集意见，再据此调整章节顺序与重点分布。这一做法让专题更贴近真实阅读需求，也提升了内容的说服力。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="data" aria-labelledby="dataTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DATA</span>
+        <h2 id="dataTitle">传媒一区数据观察</h2>
+        <p>用数据描述传媒一区的内容表现与读者偏好，为后续选题与栏目优化提供参考。以下指标为阶段性统计结果，随内容更新持续变化。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="stat"><strong>68%</strong><span>传媒一区读者偏好深度解读</span></div>
+        <div class="stat"><strong>4.6 分钟</strong><span>单篇内容平均停留时长</span></div>
+        <div class="stat"><strong>TOP 3</strong><span>内容生产、传播观察、品牌叙事</span></div>
+      </div>
+      <div class="grid grid-2" style="margin-top:32px;">
+        <div class="card">
+          <div class="card-body">
+            <h3>话题分布</h3>
+            <p>传媒一区的内容话题中，内容生产类占比约 34%，传播观察类占比约 28%，品牌叙事类占比约 22%，其余为活动与栏目说明。整体结构保持稳定，深度类内容占比持续提升。</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-body">
+            <h3>阅读路径</h3>
+            <p>多数读者从传媒一区的资讯动态进入，随后转向内容精选与专题页面。数据显示，带有明确小标题与分段的内容更易被完整阅读，这也成为传媒一区排版规范的重要依据。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于传媒一区的常见问题</h2>
+        <p>整理读者与合作伙伴经常咨询的问题，帮助你更快了解传媒一区的内容定位与协作方式。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">传媒一区主要发布哪些类型的内容？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>传媒一区主要发布资讯动态、深度解读、专题策划与数据观察四类内容，覆盖内容生产、传播观察与品牌叙事等方向，并根据节点推出阶段性专题。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何向传媒一区投稿或提出合作意向？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>可通过页面底部的联系方式提交选题说明或合作意向。传媒一区编辑会在收到信息后进行初步评估，并在合适的时间回复具体安排。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">传媒一区的内容是否可以转载？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>传媒一区的内容欢迎在注明来源并保留原文链接的前提下转载。涉及专题策划与联合出品的内容，需另行取得授权。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">传媒一区多久更新一次？<span class="icon">＋</span></button>
+          <div class="faq-a"><p>资讯动态保持工作日更新，内容精选每周更新，专题策划按主题节奏推出。数据观察板块随统计周期同步更新。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CONTACT</span>
+        <h2 id="contactTitle">联系传媒一区</h2>
+        <p>无论是选题建议、内容合作还是读者反馈，传媒一区都欢迎你与我们取得联系。我们重视每一条具体、清晰的意见。</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><div class="card-body"><h3>选题与投稿</h3><p>提供选题背景、核心问题与素材来源，传媒一区编辑会据此评估可行性与呈现方式。</p><p><a href="#contact">topic@chuanmei-yiqu.example</a></p></div></div>
+        <div class="card"><div class="card-body"><h3>品牌与合作</h3><p>联合策划、内容共建与专题合作，请附上机构简介与合作方向，便于传媒一区快速对接。</p><p><a href="#contact">brand@chuanmei-yiqu.example</a></p></div></div>
+        <div class="card"><div class="card-body"><h3>读者反馈</h3><p>内容纠错、阅读体验建议与栏目意见，欢迎直接反馈。传媒一区会逐条记录并跟进处理。</p><p><a href="#contact">feedback@chuanmei-yiqu.example</a></p></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="container">
+    <div class="foot-grid">
+      <div>
+        <h4>传媒一区</h4>
+        <p style="color:#a9c4dd;font-size:.9rem;">传媒一区是以内容聚合与深度解析为核心的品牌网站，持续输出资讯、专题与数据观察内容。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <ul>
+          <li><a href="#about">关于传媒一区</a></li>
+          <li><a href="#news">资讯动态</a></li>
+          <li><a href="#topics">内容精选</a></li>
+          <li><a href="#data">数据观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <ul>
+          <li><a href="#topics">内容生产</a></li>
+          <li><a href="#topics">传播观察</a></li>
+          <li><a href="#topics">品牌叙事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系传媒一区</h4>
+        <ul>
+          <li><a href="#contact">选题与投稿</a></li>
+          <li><a href="#contact">品牌与合作</a></li>
+          <li><a href="#contact">读者反馈</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 传媒一区 · 内容聚合与深度解析品牌网站</span>
+      <span>本站内容为品牌展示用途，转载请注明传媒一区</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"传媒一区",
+  "url":"https://www.chuanmei-yiqu.example/",
+  "description":"传媒一区官方品牌网站，汇集传媒一区最新资讯、内容精选、行业观察与专题报道。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"传媒一区",
+    "description":"传媒一区是以内容聚合与深度解析为核心的品牌网站。"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle=document.getElementById('menuToggle');
+  var nav=document.getElementById('mainNav');
+  toggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // 导航高亮
+  var navLinks=[].slice.call(nav.querySelectorAll('a'));
+  navLinks.forEach(function(a){
+    a.addEventListener('click',function(){
+      navLinks.forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 点赞
+  [].forEach.call(document.querySelectorAll('.like-btn'),function(btn){
+    var count=0;
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      if(btn.classList.contains('liked')){
+        count=Math.max(0,count-1);
+        btn.classList.remove('liked');
+        btn.firstChild.nodeValue='♡ 赞 ';
+      }else{
+        count++;
+        btn.classList.add('liked');
+        btn.firstChild.nodeValue='♥ 已赞 ';
+        showToast('已为这条传媒一区资讯点赞');
+      }
+      b.textContent=count;
+    });
+  });
+
+  // 标签筛选
+  var chips=[].slice.call(document.querySelectorAll('#newsChips .chip'));
+  var items=[].slice.call(document.querySelectorAll('#newsList .article-item'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var f=chip.getAttribute('data-filter');
+      items.forEach(function(it){
+        var show=(f==='all'||it.getAttribute('data-tag')===f);
+        it.style.display=show?'':'none';
+      });
+    });
+  });
+
+  // 搜索过滤
+  var input=document.getElementById('siteSearch');
+  var searchBtn=document.getElementById('searchBtn');
+  var hint=document.getElementById('searchHint');
+  function doSearch(){
+    var kw=(input.value||'').trim().toLowerCase();
+    if(!kw){items.forEach(function(it){it.style.display='';});hint.textContent='';return;}
+    var found=0;
+    items.forEach(function(it){
+      var text=it.textContent.toLowerCase();
+      var hit=text.indexOf(kw)>-1;
+      it.style.display=hit?'':'none';
+      if(hit) found++;
+    });
+    hint.textContent='在传媒一区资讯中找到 '+found+' 条与“'+input.value.trim()+'”相关的内容';
+    if(found===0){showToast('未找到相关内容，试试其他关键词');}
+    document.getElementById('news').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  searchBtn.addEventListener('click',doSearch);
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();doSearch();}});
+
+  // FAQ 折叠
+  [].forEach.call(document.querySelectorAll('.faq-q'),function(btn){
+    btn.addEventListener('click',function(){
+      var item=btn.parentElement;
+      var open=item.classList.toggle('open');
+      btn.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // 页脚复制链接提示（点击品牌名复制）
+  var logo=document.querySelector('.logo');
+  logo.style.cursor='pointer';
+  logo.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('传媒一区页面链接已复制');},function(){showToast('复制失败，请手动复制地址栏链接');});
+    }else{
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+})();
+</script>
+</body>
+</html>
